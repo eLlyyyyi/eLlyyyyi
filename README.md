@@ -41,8 +41,3 @@ Jetson 카메라의 영상 입력 문제를 해결하고 Tailscale과 SSH로 원
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-
-## 수상
-
-- 범정부 공공데이터·AI 활용 창업경진대회 최우수상 및 특별상 · Daejeon IP Foundry
-- 2026 AI Pilot Top Gun Challenge 장려상
