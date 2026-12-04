@@ -1,6 +1,6 @@
-# 강혜원 · Kang Hyewon
+# Hi, I'm Hyewon 👋
 
-**AI Engineer**
+**강혜원 · Kang Hyewon | AI Engineer**
 
 실시간 수어 인식 모델, 문서 OCR, 생성형 AI를 적용한 영업 서비스를 다뤘습니다.
 
@@ -20,10 +20,27 @@ Jetson 카메라의 영상 입력 문제를 해결하고 Tailscale과 SSH로 원
 - [물류 공정 시뮬레이션](https://github.com/eLlyyyyi/fulfillment-operations-simulation) · SimPy로 입고부터 출고까지 모델링하고 인력 배치에 따른 병목을 비교했습니다.
 - [ANN/RNN 전력 예측](https://github.com/eLlyyyyi/power-demand-forecasting-ann-rnn) · 기상 변수로 전력을 예측하고 두 모델의 성능을 비교했습니다.
 
-## 주로 사용한 기술
+## 🛠️ Tech Stack
 
-**AI 및 데이터** · Python, TensorFlow, MediaPipe, OpenCV, Pandas, scikit-learn  
-**웹 및 개발 환경** · React, JavaScript, Vite, Git
+**AI & Data**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat&logo=google&logoColor=white)
+
+**Frontend**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 
 ## 수상
 
